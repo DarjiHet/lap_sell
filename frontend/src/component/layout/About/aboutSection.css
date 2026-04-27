@@ -1,0 +1,32 @@
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.main > h3{
+    color: tomato;
+    text-align: center;
+    font-size: 30px;
+}
+.main > p{
+    width: 80%;
+    text-align: center;
+    padding: 20px;
+    line-height: 2;
+}
+.main > a{
+    margin-top: 60px;
+    text-decoration: none;
+    font-size: 20px;
+    color: tomato;
+}
+.main > a:hover{
+    color: blue
+}
+
+.title{
+    display: block;
+    position: relative;
+    left: 20px;
+}

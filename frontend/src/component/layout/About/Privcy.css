@@ -1,0 +1,52 @@
+.one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.one > h3{
+    color: tomato;
+    font-size: 30px;
+}
+
+.one > p{
+    width: 80%;
+    text-align: center;
+    padding: 20px;
+    line-height: 2;
+}
+
+.one > p > a:hover{
+    text-decoration: none;
+}
+
+.second{
+    width: 80%;
+}
+
+.second > .title{
+    font-weight: bold;
+    text-align: left;
+}
+
+.second > ul{
+    width: 60%;
+    text-align: center;
+    line-height: 1.5;
+    list-style-type: circle;
+}
+
+.second ul li {
+    margin-left: 40px;
+  }
+
+
+  @media screen and (max-width: 600px){
+    .second > ul{
+        width: 100%;
+    }
+    .second ul li {
+        margin-left: 0;
+    }
+  }
